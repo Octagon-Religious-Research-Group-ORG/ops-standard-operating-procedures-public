@@ -31,3 +31,6 @@ pdf/IT/SOP-IT-010-how-we-keep-our-data.pdf
 GOV/SOP-GOV-002-github-collaboration.md
 pdf/GOV/SOP-GOV-002-github-collaboration.pdf
 assets/icons
+OPS/SOP-OPS-901-linear-beside-github.md
+pdf/OPS/SOP-OPS-901-linear-beside-github.pdf
+tutorials/SPEND-A-FIRST-HOUR-IN-LINEAR.md
