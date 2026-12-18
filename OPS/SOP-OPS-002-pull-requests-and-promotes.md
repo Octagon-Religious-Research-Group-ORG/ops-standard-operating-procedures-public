@@ -61,7 +61,7 @@ gh api -X PATCH repos/<owner>/<repo> -F allow_squash_merge=false -F allow_rebase
 | Kind | Repositories |
 |---|---|
 | Proposals (7) | each organisation's own repositories of this kind (listed in its private copy) |
-| Procedures (5) | the `ops-standard-operating-procedures` repositories of THEF, the lab desk (`-thef`), PIR, Psanctuary and O-R-G |
+| Procedures (5) | the `ops-standard-operating-procedures` repositories of THEF, the lab desk (`-thef`), PIR, Psanctuary and ORG |
 
 **Before the setting changed, some Promotes were squashed.** A check on 2026-10-31 looked only at the latest Promotes and found two-parent merges; a full audit on 2026-11-01 found earlier squashes. What that cost, and how it was recovered, is in **Honest history** below.
 
