@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
-  <title id="t">Procedures, public: Octagon Religious Research Group</title>
+  <title id="t">Procedures, public: ORG</title>
   <desc id="d">ORG's family banner: an emerald octagon draws itself and its eight corners arrive one by one, over a rail of ORG's four shades. With reduced motion, the finished picture shows at once.</desc>
   <style>
     /* Motion only for readers who have not asked for less; nothing is hidden outside this block. */
@@ -54,7 +54,7 @@
       <g class="stop s8"><circle cx="937.9" cy="88.2" r="14" fill="#34d399" stroke="#34d399" stroke-width="2.5"/><text x="937.9" y="92.7" fill="#0f172a">8</text></g>
     </g>
     <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-      <text x="64" y="68" font-size="14" font-weight="700" letter-spacing="3.5" fill="#34d399">OCTAGON RELIGIOUS RESEARCH GROUP · ORG</text>
+      <text x="64" y="68" font-size="14" font-weight="700" letter-spacing="3.5" fill="#34d399">ORG</text>
       <text x="61" y="134" font-size="64" font-weight="700" fill="#f8fafc" letter-spacing="-1">Procedures, public</text>
       <rect x="64" y="152" width="96" height="4" rx="2" fill="#059669"/>
       <text x="64" y="188" font-size="22" fill="#a7f3d0">The procedures ORG shares with everyone.</text>

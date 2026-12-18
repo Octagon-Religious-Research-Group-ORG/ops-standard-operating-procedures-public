@@ -4,7 +4,7 @@
 
 # ORG procedures, public
 
-*The public shelf of the Octagon Religious Research Group's standard operating procedures.*
+*The public shelf of ORG's standard operating procedures.*
 
 ![Procedures](https://img.shields.io/badge/procedures-public_shelf-059669?style=flat-square)
 ![Allowlist](https://img.shields.io/badge/allowlist-proposed-064e3b?style=flat-square)
